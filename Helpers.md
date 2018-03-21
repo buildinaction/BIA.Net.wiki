@@ -30,7 +30,7 @@ The framework's helpers are distributed into several categories :
 
   - CheckBoxListFor : Helper that displays a list of checkboxes from an IEnumerable<SelectListItems> that allows multiselection
 
-     ![ChekBoxListFor2.png](.attachments/ChekBoxListFor2-a97cad29-bbad-4b02-a866-bba825cc31cd.png)
+     ![ChekBoxListFor2.png](/BIAdotNet/BIA.Net/blob/master/img/WikiPicture/ChekBoxListFor2.png)
   - MultiselectFor : The usage is exactly the same as CheckBoxListFor except that the helper design is different and that there are two more parameters.
 
     searchAppearOver is the integer that indicates the number of items alowed in the list before the search functionality is used. It is 8 by default.
