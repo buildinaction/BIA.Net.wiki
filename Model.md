@@ -17,7 +17,7 @@ It requiered to have an entityframework model.
 
 ## Usage of TGenericRepository, TGenericContext and TDBContainer
 
-=> In your project create an entityframework model change the template who generate entity classe to make inherit this classes of ObjectRemap. Sample [https://github.com/BIAdotNet/BIA.Net/blob/master/img/WikiPicture/ProjectDB.tt](here).
+=> In your project create an entityframework model change the template who generate entity classe to make inherit this classes of ObjectRemap. Sample [here](https://github.com/BIAdotNet/BIA.Net/blob/master/img/WikiPicture/ProjectDB.tt).
 - in following sample the name of the Entity Container is : ZZProjectNameZZDBContainer
 
 =>Add mapping classes to use easily those template :
