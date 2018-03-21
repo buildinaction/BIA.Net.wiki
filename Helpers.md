@@ -37,7 +37,7 @@ The framework's helpers are distributed into several categories :
 
     multiselectParameter is a string used to add some functions to the helper. For more informations about these functions, check the "Configuration Options" part here. It is "maxHeight: 200, buttonWidth: '100%'" by default.
 
-    ![MultiselectFor.png](.attachments/MultiselectFor-a2ee3852-a79a-43b6-ac30-2a1678e8f1f1.png)
+    ![MultiselectFor.png](/BIAdotNet/BIA.Net/blob/master/img/WikiPicture/MultiselectFor.png)
 
 - HtmlHelpersScript :
    - RenderScript : Helper that renders in the view the scripts that are placed in the htmlHelper ViewContext in order of priority.
