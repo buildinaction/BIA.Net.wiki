@@ -7,7 +7,7 @@ The package BIA.Net.Model contains mainly the class:
 - TGenericRepository<Entity, ProjectDBContext, ProjectDBContainer> : IGenericRepository<Entity, ProjectDBContext>
 - TDBContainer<ProjectDBContext>
 - TGenericContext<ProjectDBContext, ProjectDBContainer>
-- TGenericTransaction<ProjectDBContext, ProjectDBContainer>
+- TGenericTransaction<ProjectDBContainer>
 
 Those classes offer advanced functionnalities for entity framework:
 - Four filters context (All, Read, Write, Delete)
