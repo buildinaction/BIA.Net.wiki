@@ -22,21 +22,14 @@ It requiered to have an entityframework model.
 
 => Acces to the repository and entity elements :
 ```csharp
-// Initialize one time the context => the context key can be use for several repository creations
-Guid contextTempGuid = Guid.NewGuid();
-GenericContext.Init(contextKey);
-
 /// Create a repository based on an Entity Classe (here: MyEntity) 
-GenericRepository<MyEntity> Repository = new GenericRepository<MyEntity>(contextKey);
+TGenericRepository<MyEntity, ZZProjectNameZZDBContainer> Repository = new TGenericRepository<MyEntity, ZZProjectNameZZDBContainer>();;
 
 ... Initialization option ....
-
 /// Acces to element
 IQueryable<MyEntity> query = Repository.GetStandardQuery();
 List<MyEntity> list = query.ToList();
 
-/// Dispose the context => it dispose all repository created with this key
- BusinessContext.Dispose(contextKey);
 ```
 
 => Use Context filter :
