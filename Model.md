@@ -19,7 +19,10 @@ It requiered to have an entityframework model.
 => In your project create an entityframework model change the template who generate entity classe to make inherit this classes of ObjectRemap. Sample [here](https://github.com/BIAdotNet/BIA.Net/blob/master/img/WikiPicture/ProjectDB.tt).
 - in following sample the name of the Entity Container is : ZZProjectNameZZDBContainer
  
-
+=> The TDBContainer should be referenced by unity. Place the folowing code in unity config : 
+```csharp
+            BIAUnity.RegisterType<TDBContainer<ZZProjectNameZZDBContainer>, TDBContainer<ZZProjectNameZZDBContainer>>();
+``` 
 => Acces to the repository and entity elements :
 ```csharp
 /// Create a repository based on an Entity Classe (here: MyEntity) 
