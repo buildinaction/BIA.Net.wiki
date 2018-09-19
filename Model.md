@@ -4,9 +4,8 @@
 
 ## Overview
 The package BIA.Net.Model contains mainly the class:
-- TGenericRepository<Entity, ProjectDBContext, ProjectDBContainer> : IGenericRepository<Entity, ProjectDBContext>
+- TGenericRepository<Entity, ProjectDBContext>
 - TDBContainer<ProjectDBContext>
-- TGenericContext<ProjectDBContext, ProjectDBContainer>
 - TGenericTransaction<ProjectDBContainer>
 
 Those classes offer advanced functionnalities for entity framework:
@@ -19,65 +18,6 @@ It requiered to have an entityframework model.
 
 => In your project create an entityframework model change the template who generate entity classe to make inherit this classes of ObjectRemap. Sample [here](https://github.com/BIAdotNet/BIA.Net/blob/master/img/WikiPicture/ProjectDB.tt).
 - in following sample the name of the Entity Container is : ZZProjectNameZZDBContainer
-
-=>Add mapping classes to use easily those template :
-```csharp
-/// <summary>
-/// Mapping class for database container to hide generic implementation usage of generic context.
-/// </summary>
-public class DBContainer : TDBContainer<ZZProjectNameZZDBContainer>
-{ 
-
-}
-
-/// <summary>
-/// Mapping class to hide generic implementation usage of generic context.
-/// </summary>
-public class GenericContext : TGenericContext<ZZProjectNameZZDBContainer, DBContainer>
-{ 
-
-}
-
-/// <summary>
-/// Generic repository class for Starlings application context. 
- /// </summary>
-/// <typeparam name="T">Type of entity handle by the repository.</typeparam>
-public partial class GenericRepository<T> : TGenericRepository<T, ZZProjectNameZZDBContainer, DBContainer>
-where T : ObjectRemap, new()
-{
-    /// <summary>
-    /// Initializes a new instance of the <see cref="GenericRepository{T}"/> class, using the provided key identifier to retrieve the context.
-    /// </summary>
-    /// <param name="contextKey">The key identifier to use for appropriate context usage.</param>
-
-    public GenericRepository(Guid contextKey)
-    : base(contextKey)
-    { 
-
-    }
-
- 
-
-    /// <summary>
-    /// Initializes a new instance of the <see cref="GenericRepository{T}"/> class, using the provided context.
-    /// </summary>
-    /// <param name="dbcontainer">The container to use as context.</param>
-    public GenericRepository(DBContainer dbcontainer)
-    : base(dbcontainer)
-    { 
-
-    }
-
-}
-
-/// <summary>
-/// Generic transaction class.
-/// </summary>
-public class GenericTransaction : TGenericTransaction<ZZProjectNameZZDBContainer, DBContainer>
-{ 
-
-}
-```
  
 
 => Acces to the repository and entity elements :
