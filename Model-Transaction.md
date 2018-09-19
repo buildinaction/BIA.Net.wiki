@@ -1,10 +1,10 @@
+## Usage in standard BIA project:
 
-
-Usage in standard BIA project:
-
-use it in a service like that:
+Use it in a service like that:
 ```csharp
 bool wasInTransaction = GenericTransaction.BeginTransaction();
 //Make your create, update, insert or delete
 GenericTransaction.EndTransaction(wasInTransaction);
 ```
+
+
